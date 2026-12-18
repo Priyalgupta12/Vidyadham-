@@ -1,49 +1,103 @@
 # Vidyadham
 
-A welcoming, responsive landing page for **Vidyadham**—a place to learn with purpose, grow with confidence, and build a brighter future. Built with plain HTML, CSS, and JavaScript: no framework, build step, or package installation required.
+A modern, responsive education website for **Vidyadham**. It introduces the learning approach, explains the community's values, and includes a simple contact form.
 
-## Run it locally
+This project is made with only **HTML, CSS, and JavaScript**. You do not need to install a framework or build the project before viewing it.
 
-### Option 1: Open the page
+## What the website includes
 
-Open `index.html` in a modern browser. Most of the site works directly from the file system.
-
-### Option 2: Start a local web server
-
-From the project directory, run either command:
-
-```bash
-# Python 3
-python3 -m http.server 8000
-```
-
-```bash
-# Node.js (no packages required)
-npx serve .
-```
-
-Then visit [http://localhost:8000](http://localhost:8000) (or the address printed by `serve`). Stop the server with `Ctrl+C`.
+- A welcoming homepage with a brief introduction
+- Sections about Vidyadham's learning approach and values
+- A mobile-friendly navigation menu
+- A responsive layout for phones, tablets, and computers
+- A contact form that prepares an email in the visitor's email application
+- Automatic update of the copyright year
+- Keyboard-friendly navigation and support for reduced-motion preferences
 
 ## Project files
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Page content, semantic structure, and metadata |
-| `styles.css` | Responsive layout, visual design, and reduced-motion support |
-| `script.js` | Mobile navigation, current footer year, and email enquiry form |
+| `index.html` | Contains the website text and page structure |
+| `styles.css` | Controls colors, layout, fonts, and mobile responsiveness |
+| `script.js` | Handles the mobile menu, footer year, and contact form |
 
-## Make it yours
+## View the website locally
 
-- **Update the identity and copy:** Edit the title, descriptions, navigation, and page text in `index.html`.
-- **Tune the look:** Adjust the color variables near the top of `styles.css`; layout breakpoints and responsive rules are in the same file.
-- **Set the enquiry email:** In `script.js`, replace `hello@vidyadham.example` with an inbox you control. The form opens the visitor's email application with the message filled in; it does not send or store submissions itself.
-- **Use your own fonts:** The page currently loads DM Sans and Manrope from Google Fonts. Change the font link in `index.html` and the `--display` / `--body` variables in `styles.css` to use different fonts. System-font fallbacks are included.
-- **Add real institute details:** Replace the adaptable brand copy with verified address, contact, admissions, and program information before publishing.
+### Easy option: open the file
 
-## Accessibility and browser support
+1. Download or clone this repository.
+2. Open `index.html` in a web browser.
 
-The page uses semantic landmarks, a skip link, visible focus behavior, labelled form controls, descriptive image text, and an accessible live status message. It also honors the browser's reduced-motion preference. Use a current version of Chrome, Firefox, Safari, or Edge.
+### Recommended option: use a local web server
 
-## Publish
+A local server prevents browser issues with relative files and makes the website behave more like a published site.
 
-The site is static and can be deployed to GitHub Pages or any static hosting provider. For GitHub Pages, push these files to the repository's `main` branch, then enable Pages for the branch in the repository's **Settings → Pages**.
+With Python 3:
+
+```bash
+python3 -m http.server 8000
+```
+
+With Node.js:
+
+```bash
+npx serve .
+```
+
+Open [http://localhost:8000](http://localhost:8000) in a browser. Stop the server by pressing `Ctrl+C` in the terminal.
+
+## Customize the website
+
+### Change the text
+
+Update the headings, descriptions, navigation labels, and contact text in `index.html`.
+
+### Change the colors and design
+
+Open `styles.css` and edit the color variables near the top of the file:
+
+```css
+:root {
+  --paper: #f8f6f0;
+  --ink: #202a27;
+  --green: #23483e;
+  --lime: #d7ed86;
+  --orange: #e58b5d;
+}
+```
+
+### Set the contact email
+
+Open `script.js` and replace this placeholder address:
+
+```js
+mailto:hello@vidyadham.example
+```
+
+The contact form opens the visitor's email application with the name, email, and message already filled in. It does not send or save messages on a server.
+
+### Add real institute information
+
+Before publishing, replace placeholder or general copy with verified details, including:
+
+- Address
+- Phone number and email address
+- Admissions information
+- Courses or programs
+- Social media links
+- School or organization policies
+
+## Browser support
+
+Use a current version of Chrome, Firefox, Safari, or Microsoft Edge.
+
+## Publish with GitHub Pages
+
+1. Push all project files to the repository's `main` branch.
+2. Open the repository on GitHub.
+3. Go to **Settings** > **Pages**.
+4. Under **Build and deployment**, select **Deploy from a branch**.
+5. Choose the `main` branch and the `/ (root)` folder, then save.
+
+GitHub Pages will publish the website as a static site.
