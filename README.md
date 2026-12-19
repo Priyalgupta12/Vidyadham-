@@ -10,7 +10,7 @@ This project is made with only **HTML, CSS, and JavaScript**. You do not need to
 - Sections about Vidyadham's learning approach and values
 - A mobile-friendly navigation menu
 - A responsive layout for phones, tablets, and computers
-- A contact form that prepares an email in the visitor's email application
+- A contact form that includes the visitor's topic in an email prepared by their email application
 - Automatic update of the copyright year
 - Keyboard-friendly navigation and support for reduced-motion preferences
 

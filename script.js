@@ -22,9 +22,10 @@ document.querySelector("#contact-form").addEventListener("submit", (event) => {
   if (!form.reportValidity()) return;
 
   const formData = new FormData(form);
-  const subject = encodeURIComponent(`Vidyadham enquiry from ${formData.get("name")}`);
+  const topic = formData.get("topic");
+  const subject = encodeURIComponent(`Vidyadham enquiry: ${topic}`);
   const body = encodeURIComponent(
-    `Name: ${formData.get("name")}\nEmail: ${formData.get("email")}\n\n${formData.get("message")}`,
+    `Topic: ${topic}\nName: ${formData.get("name")}\nEmail: ${formData.get("email")}\n\n${formData.get("message")}`,
   );
   document.querySelector("#form-note").textContent =
     "Opening your email app. Update the recipient address in script.js before publishing.";

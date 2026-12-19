@@ -113,9 +113,11 @@ blockquote { position: relative; z-index: 1; max-width: 720px; margin: 10px 0 21
 .contact-aside span { color: var(--orange); font-size: 20px; }
 .contact-form { display: flex; flex-direction: column; padding-top: 5px; }
 .contact-form label { margin-bottom: 8px; color: #536159; font-size: 11px; font-weight: 600; }
-.contact-form input, .contact-form textarea { width: 100%; margin-bottom: 19px; padding: 12px 0; border: 0; border-bottom: 1px solid #cdd2c8; border-radius: 0; outline: none; background: transparent; color: var(--ink); font-size: 13px; resize: vertical; }
-.contact-form input:focus, .contact-form textarea:focus { border-bottom-color: var(--green); }
+.contact-form input, .contact-form select, .contact-form textarea { width: 100%; margin-bottom: 19px; padding: 12px 0; border: 0; border-bottom: 1px solid #cdd2c8; border-radius: 0; outline: none; background: transparent; color: var(--ink); font-size: 13px; }
+.contact-form textarea { resize: vertical; }
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { border-bottom-color: var(--green); }
 .contact-form input::placeholder, .contact-form textarea::placeholder { color: #a0a9a0; }
+.contact-form select:invalid { color: #a0a9a0; }
 .form-submit { align-self: flex-start; margin-top: 3px; }
 .form-note { min-height: 18px; margin: 12px 0 0; color: #78847b; font-size: 10px; }
 .site-footer { background: #e9e9df; }

@@ -116,6 +116,14 @@
           <input id="name" name="name" autocomplete="name" placeholder="How should we address you?" required>
           <label for="email">Email address</label>
           <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          <label for="topic">What can we help with?</label>
+          <select id="topic" name="topic" required>
+            <option value="" disabled selected>Select a topic</option>
+            <option>Admissions and enrollment</option>
+            <option>Learning approach</option>
+            <option>Community and support</option>
+            <option>Something else</option>
+          </select>
           <label for="message">What would you like to know?</label>
           <textarea id="message" name="message" rows="3" placeholder="Tell us a little about what you're looking for…" required></textarea>
           <button class="button button-dark form-submit" type="submit">Prepare your message <span aria-hidden="true">↗</span></button>
